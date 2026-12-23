@@ -3,7 +3,7 @@
 Analysis of Zippto's midnight-to-4 AM delivery launch across 4 cities (28 Sep - 22 Nov 2026). Short version: stop the blanket free-delivery waiver, pause night ops in Hyderabad and Gurugram, and keep paid night delivery running in Bengaluru and Mumbai.
 
 ## Links & Files
-- Live dashboard: *(add Streamlit URL after deploying)*
+- Live dashboard: https://zippto-night-owl-analysis-sx6z8pbzgfmr7rlobxvhzp.streamlit.app/
 - CFO memo (1 page): `reports/cfo_memo.pdf`
 - 12 business questions & answers: `reports/answer_table.md`
 - SQL queries: `sql/12_business_questions.sql`
